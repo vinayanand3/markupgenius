@@ -1,11 +1,9 @@
-<div align="center">
-<img width="1200" height="475" alt="MarkupGenius Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
 # 🚀 MarkupGenius
 ### Convert Anything to Perfect Markdown with Gemini AI
-</div>
-
 ---
+
+Try it here: https://ai.studio/apps/drive/16eAdyLktcMBGlYX08V0OXzlDNb0cfPy5?fullscreenApplet=true
+
 
 ## 📖 Overview
 **MarkupGenius** is a powerful, AI-driven utility that transforms plain text or website URLs into clean, semantic, and well-structured Markdown. Leveraging the speed and intelligence of the Gemini API, it supports multiple conversion styles tailored for different needs—from blog posts to technical documentation.
