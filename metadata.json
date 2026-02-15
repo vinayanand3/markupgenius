@@ -1,0 +1,5 @@
+{
+  "name": "MarkupGenius - Text to Markdown Converter",
+  "description": "A powerful tool to convert any plain text into structured Markdown using the Gemini API. Supports various formatting styles like Blog Posts, Documentation, and Summaries.",
+  "requestFramePermissions": []
+}
